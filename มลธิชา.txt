@@ -1,0 +1,48 @@
+<html>
+   <head>
+   <body><h1>ระบบจองรถยนต์ของเต้นท์รถ<h1><br>
+   
+</head>
+<body bgcolor="#ecbdc4">
+      <p><font style="color:#000000"><h2>ชื่อ</h2></font> 
+      <font style="color:red"><h2><span>นางสาวมลธิชา</span></h2></font>
+      <p><font style="color:#000000"><h2>นามสกุล</h2></font> 
+      <font style="color:red"><h2><span>เรืองรักษ์</span></h2></font>
+      <p><font style="color:#000000"><h2>เบอร์โทรศัพท์</h2></font> 
+      <font style="color:red"><h2><span>0990599353</span></h2></font>
+      <p><font style="color:#000000"><h2>ที่อยู่</h2></font> 
+      <font style="color:red"><h2><span>194</span></h2></font>
+      <table border="1" width="100" heigth="100">
+        <tr>
+             <td class="red-cell">ครั้งที่ </td>
+             <td>ชื่อรุ่นรถ</td>
+             <td>รูปรถ</td>
+             <td>จำนวนวันที่ยืม</td>
+             <td>วันเดือนปี(คืน)</td>
+            
+             
+        </tr>
+        <tr>
+             <td>1</td>
+             <td>ฮอนด้า</td>
+             <td><img src="C:\023\ฮอนด้า.jpg"alt"ฮอนด้า" width="50" height="50"></td>
+             <td>10วัน</td>
+             <td>15 ตุลาคม 2568</td>
+        </tr>
+        <tr>
+             <td>2</td>
+             <td>โคโยต้า</td>
+             <td><img src="C:\023\โคโยต้า.jpg"alt"โคโยต้า" width="50" height="50"></td>
+             <td>5วัน</td>
+             <td>1 พฤศจิกายน 2568</td>
+        </tr>
+        <tr>
+             <td>3</td>
+             <td>อิซูซุ</td>
+             <td><img src="C:\023\อิซูซุ.jpg"alt"อิซูซุ" width="50" height="50"></td>
+             <td>32วัน</td>
+             <td>32 ธันวาคม 2569</td>
+        </tr>
+    </table>
+  </body>
+</html>
